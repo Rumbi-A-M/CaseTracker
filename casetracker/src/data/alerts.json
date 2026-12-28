@@ -1,0 +1,81 @@
+[{
+  "id": 1,
+  "time": "2026-12-28T01:15:00Z",
+  "sourceIp": "192.0.2.45",
+  "rule": "Multiple failed login attempts",
+  "severity": "High",
+  "status": "Open"
+},
+{
+    "id": 2,
+    "time": "2026-12-28T01:22:00Z",
+    "sourceIp": "192.0.2.78",
+    "rule": "Port scanning activity detected",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 3,
+    "time": "2026-12-28T01:30:00Z",
+    "sourceIp": "198.51.100.34",
+    "rule": "Repeated authentication failures",
+    "severity": "Medium",
+    "status": "Investigating"
+  },
+  {
+    "id": 4,
+    "time": "2026-12-28T01:45:00Z",
+    "sourceIp": "203.0.113.56",
+    "rule": "Potential malware communication",
+    "severity": "Critical",
+    "status": "Open"
+  },
+  {
+    "id": 5,
+    "time": "2026-12-28T02:00:00Z",
+    "sourceIp": "192.0.2.91",
+    "rule": "Unusual DNS query volume",
+    "severity": "Medium",
+    "status": "Resolved"
+  },
+  {
+    "id": 6,
+    "time": "2026-12-28T02:12:00Z",
+    "sourceIp": "198.51.100.87",
+    "rule": "Suspicious privilege escalation",
+    "severity": "Critical",
+    "status": "Investigating"
+  },
+  {
+    "id": 7,
+    "time": "2026-12-28T02:25:00Z",
+    "sourceIp": "203.0.113.102",
+    "rule": "Unusual data transfer detected",
+    "severity": "High",
+    "status": "Open"
+  },
+  {
+    "id": 8,
+    "time": "2026-12-28T02:40:00Z",
+    "sourceIp": "192.0.2.115",
+    "rule": "Multiple access attempts to restricted resource",
+    "severity": "Low",
+    "status": "Resolved"
+  },
+  {
+    "id": 9,
+    "time": "2026-12-28T02:55:00Z",
+    "sourceIp": "198.51.100.143",
+    "rule": "Potential command-and-control beaconing",
+    "severity": "Critical",
+    "status": "Open"
+  },
+  {
+    "id": 10,
+    "time": "2026-12-28T03:10:00Z",
+    "sourceIp": "203.0.113.201",
+    "rule": "Unexpected configuration change",
+    "severity": "Medium",
+    "status": "Investigating"
+  }
+]
